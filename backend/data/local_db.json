@@ -1,0 +1,1245 @@
+{
+  "users": [
+    {
+      "_id": "84f9a2e05c56494490a4c727",
+      "createdAt": "2026-08-15T15:59:41.568Z",
+      "name": "Demo Candidate",
+      "email": "demo@placement.com",
+      "password": "$2a$10$ZhRvn8kgiCTX3tMAR2SSCuTxPDpBm2aXCBSf8lt/yezdbbrZYdN0u",
+      "targetCompanies": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "_id": "d751dc3143b6b78f91b55366",
+      "createdAt": "2026-08-15T15:59:41.566Z",
+      "text": "A train running at the speed of 60 km/hr crosses a pole in 9 seconds. What is the length of the train in meters?",
+      "options": [
+        "120 metres",
+        "150 metres",
+        "180 metres",
+        "324 metres"
+      ],
+      "correctAnswer": 1,
+      "category": "quant",
+      "companyTags": [
+        "TCS",
+        "Infosys",
+        "Wipro"
+      ],
+      "difficulty": "easy",
+      "explanation": "Speed in m/sec = 60 * (5/18) = 50/3 m/sec. Length of train = Speed * Time = (50/3) * 9 = 150 metres."
+    },
+    {
+      "_id": "cdaaaf1ab15041dc62100602",
+      "createdAt": "2026-08-15T15:59:41.566Z",
+      "text": "If a person sells an article for Rs. 650 gaining 30%, what was the cost price of the article?",
+      "options": [
+        "Rs. 450",
+        "Rs. 500",
+        "Rs. 520",
+        "Rs. 550"
+      ],
+      "correctAnswer": 1,
+      "category": "quant",
+      "companyTags": [
+        "Infosys",
+        "Cognizant"
+      ],
+      "difficulty": "easy",
+      "explanation": "Cost Price = (Selling Price * 100) / (100 + Gain%) = (650 * 100) / 130 = Rs. 500."
+    },
+    {
+      "_id": "ede679f667ff2fbf6fc37e96",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Two pipes A and B can fill a tank in 20 minutes and 30 minutes respectively. If both pipes are opened together, the time taken to fill the tank is:",
+      "options": [
+        "50 minutes",
+        "25 minutes",
+        "15 minutes",
+        "12 minutes"
+      ],
+      "correctAnswer": 3,
+      "category": "quant",
+      "companyTags": [
+        "TCS",
+        "Wipro",
+        "Accenture"
+      ],
+      "difficulty": "medium",
+      "explanation": "Part filled by A and B in 1 min = (1/20 + 1/30) = 5/60 = 1/12. Hence, tank will be filled in 12 minutes."
+    },
+    {
+      "_id": "f6069335ed25c6c82c5a3e52",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "A sum of money at simple interest amounts to Rs. 815 in 3 years and to Rs. 854 in 4 years. The sum is:",
+      "options": [
+        "Rs. 650",
+        "Rs. 690",
+        "Rs. 698",
+        "Rs. 700"
+      ],
+      "correctAnswer": 2,
+      "category": "quant",
+      "companyTags": [
+        "TCS",
+        "Infosys"
+      ],
+      "difficulty": "medium",
+      "explanation": "S.I. for 1 year = Rs. (854 - 815) = Rs. 39. S.I. for 3 years = Rs. (39 * 3) = Rs. 117. Principal = Rs. (815 - 117) = Rs. 698."
+    },
+    {
+      "_id": "d3cdfae4b99408b2fdbb1833",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "In how many different ways can the letters of the word 'LEADING' be arranged in such a way that the vowels always come together?",
+      "options": [
+        "360",
+        "480",
+        "720",
+        "5040"
+      ],
+      "correctAnswer": 2,
+      "category": "quant",
+      "companyTags": [
+        "Accenture",
+        "Cognizant",
+        "Wipro"
+      ],
+      "difficulty": "medium",
+      "explanation": "Vowels in 'LEADING' are E, A, I (3 vowels). Consonants: L, D, N, G (4 consonants). Treat 3 vowels as 1 unit. Total units = 4 + 1 = 5 units, arrangeable in 5! = 120 ways. The 3 vowels can arrange among themselves in 3! = 6 ways. Total ways = 120 * 6 = 720."
+    },
+    {
+      "_id": "fbc674d3773f8146321a7d01",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "A batsman scores 87 runs in the 17th inning and thus increases his average by 3. Find his average after the 17th inning.",
+      "options": [
+        "36",
+        "39",
+        "42",
+        "45"
+      ],
+      "correctAnswer": 1,
+      "category": "quant",
+      "companyTags": [
+        "Infosys",
+        "TCS"
+      ],
+      "difficulty": "medium",
+      "explanation": "Let previous average be x. Total runs in 16 innings = 16x. (16x + 87) / 17 = x + 3 => 16x + 87 = 17x + 51 => x = 36. Average after 17th inning = 36 + 3 = 39."
+    },
+    {
+      "_id": "7ad4aacf0f94b74db8c3aefe",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "What is the probability of getting a sum 9 from two throws of a standard 6-sided dice?",
+      "options": [
+        "1/6",
+        "1/8",
+        "1/9",
+        "1/12"
+      ],
+      "correctAnswer": 2,
+      "category": "quant",
+      "companyTags": [
+        "TCS",
+        "Accenture"
+      ],
+      "difficulty": "easy",
+      "explanation": "Total outcomes = 6 * 6 = 36. Favorable outcomes for sum 9: (3,6), (4,5), (5,4), (6,3) = 4 pairs. Probability = 4/36 = 1/9."
+    },
+    {
+      "_id": "60797a58e94ba8c1b55ad2a6",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "A boat can travel with a speed of 13 km/hr in still water. If the speed of the stream is 4 km/hr, find the time taken by the boat to go 68 km downstream.",
+      "options": [
+        "2 hours",
+        "3 hours",
+        "4 hours",
+        "5 hours"
+      ],
+      "correctAnswer": 2,
+      "category": "quant",
+      "companyTags": [
+        "Wipro",
+        "Cognizant"
+      ],
+      "difficulty": "easy",
+      "explanation": "Downstream speed = 13 + 4 = 17 km/hr. Time taken = Distance / Speed = 68 / 17 = 4 hours."
+    },
+    {
+      "_id": "c9d0b4d8d6aa62f8a672c3c5",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Three numbers are in the ratio of 3 : 4 : 5 and their L.C.M. is 2400. Their H.C.F. is:",
+      "options": [
+        "40",
+        "80",
+        "120",
+        "200"
+      ],
+      "correctAnswer": 0,
+      "category": "quant",
+      "companyTags": [
+        "TCS",
+        "Infosys"
+      ],
+      "difficulty": "medium",
+      "explanation": "Let the numbers be 3x, 4x and 5x. Their LCM = 60x. Given 60x = 2400 => x = 40. Since HCF of (3x, 4x, 5x) is x, HCF = 40."
+    },
+    {
+      "_id": "15c18813ba76cb42573862ca",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "A man can row 9 1/3 kmph in still water and finds that it takes him thrice as much time to row up than as to row down the same distance in the river. The speed of the current is:",
+      "options": [
+        "3 1/3 kmph",
+        "4 2/3 kmph",
+        "5 kmph",
+        "6 1/3 kmph"
+      ],
+      "correctAnswer": 1,
+      "category": "quant",
+      "companyTags": [
+        "Infosys",
+        "Wipro"
+      ],
+      "difficulty": "hard",
+      "explanation": "Let current speed be y. Speed downstream = 28/3 + y, Speed upstream = 28/3 - y. Time up = 3 * Time down => (28/3 + y) = 3 * (28/3 - y) => 4y = 56/3 => y = 14/3 = 4 2/3 kmph."
+    },
+    {
+      "_id": "6952731ff0741ed1b23d1b34",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "A and B invest in a business in the ratio 3 : 2. If 5% of the total profit goes to charity and A's share is Rs. 855, what is the total profit?",
+      "options": [
+        "Rs. 1425",
+        "Rs. 1500",
+        "Rs. 1537.50",
+        "Rs. 1575"
+      ],
+      "correctAnswer": 1,
+      "category": "quant",
+      "companyTags": [
+        "Accenture",
+        "TCS"
+      ],
+      "difficulty": "hard",
+      "explanation": "Let total profit be P. Profit distributed = 0.95 P. A's share = (3/5) * 0.95 P = 0.57 P. 0.57 P = 855 => P = 855 / 0.57 = Rs. 1500."
+    },
+    {
+      "_id": "5a6950bb02ddb2b522ce8cc8",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "The difference between simple and compound interest on a sum of money for 2 years at 10% per annum is Rs. 65. The sum is:",
+      "options": [
+        "Rs. 6500",
+        "Rs. 6000",
+        "Rs. 7000",
+        "Rs. 7500"
+      ],
+      "correctAnswer": 0,
+      "category": "quant",
+      "companyTags": [
+        "Cognizant",
+        "TCS"
+      ],
+      "difficulty": "medium",
+      "explanation": "Formula for difference for 2 years: Diff = P * (R/100)^2. 65 = P * (10/100)^2 = P * (1/100) => P = 65 * 100 = Rs. 6500."
+    },
+    {
+      "_id": "db43bffb25d3a3f9d722ac90",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Look at this series: 2, 1, (1/2), (1/4), ... What number should come next?",
+      "options": [
+        "(1/3)",
+        "(1/8)",
+        "(2/8)",
+        "(1/16)"
+      ],
+      "correctAnswer": 1,
+      "category": "logical",
+      "companyTags": [
+        "TCS",
+        "Infosys",
+        "Wipro"
+      ],
+      "difficulty": "easy",
+      "explanation": "This is a simple division series; each number is one-half of the previous number. (1/4) / 2 = (1/8)."
+    },
+    {
+      "_id": "8ab828356093bbd27807b1a3",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Pointing to a photograph of a boy, Suresh said, 'He is the son of the only son of my mother.' How is Suresh related to that boy?",
+      "options": [
+        "Brother",
+        "Uncle",
+        "Cousin",
+        "Father"
+      ],
+      "correctAnswer": 3,
+      "category": "logical",
+      "companyTags": [
+        "TCS",
+        "Wipro",
+        "Accenture"
+      ],
+      "difficulty": "easy",
+      "explanation": "The only son of Suresh's mother is Suresh himself. So, the boy in the photograph is Suresh's son, meaning Suresh is the father."
+    },
+    {
+      "_id": "896dd317b3291daaae0fd1c7",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "In a certain code, COMPUTER is written as RFUVQNPC. How is MEDICINE written in that code?",
+      "options": [
+        "MFEDJJOE",
+        "EOJDEJFM",
+        "EOJDJEFM",
+        "MFEJDJOE"
+      ],
+      "correctAnswer": 2,
+      "category": "logical",
+      "companyTags": [
+        "Infosys",
+        "Cognizant"
+      ],
+      "difficulty": "medium",
+      "explanation": "Reverse the word COMPUTER -> RETUPMOC, then add 1 to inner letters (E->F, T->U, U->V, P->Q, M->N, O->P) while preserving first and last: R F U V Q N P C. For MEDICINE: Reverse is ENICIDEM, inner letters shifted by +1 -> E (N->O, I->J, C->D, I->J, D->E, E->F) M = EOJDJEFM."
+    },
+    {
+      "_id": "9dc26023e64b319ab4f07f0a",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Statements: All mangoes are golden in color. No golden-colored things are cheap.\nConclusions:\nI. All mangoes are cheap.\nII. Golden-colored mangoes are not cheap.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Either I or II follows",
+        "Neither I nor II follows"
+      ],
+      "correctAnswer": 1,
+      "category": "logical",
+      "companyTags": [
+        "TCS",
+        "Infosys"
+      ],
+      "difficulty": "easy",
+      "explanation": "Since all mangoes are golden and golden things are not cheap, mangoes are definitely not cheap. Thus II follows directly."
+    },
+    {
+      "_id": "5771663da8113f89998c72cb",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "A is father of C and D is son of B. E is brother of A. If C is sister of D, how is B related to E?",
+      "options": [
+        "Daughter",
+        "Sister-in-law",
+        "Husband",
+        "Brother"
+      ],
+      "correctAnswer": 1,
+      "category": "logical",
+      "companyTags": [
+        "Accenture",
+        "Wipro"
+      ],
+      "difficulty": "medium",
+      "explanation": "A is father of C and C is sister of D, so A is also father of D. Since D is son of B, B must be the mother of D and wife of A. E is brother of A, so B is Sister-in-law to E."
+    },
+    {
+      "_id": "e3a61d25a045b796330881c6",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Find the odd one out from the given options:\n3, 5, 11, 14, 17, 21",
+      "options": [
+        "21",
+        "17",
+        "14",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "category": "logical",
+      "companyTags": [
+        "Infosys",
+        "Cognizant"
+      ],
+      "difficulty": "easy",
+      "explanation": "14 is the only even number in the group; all others are odd numbers."
+    },
+    {
+      "_id": "be7ca8797356373385d12d47",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "If SOUTH-EAST becomes NORTH, NORTH-EAST becomes WEST and so on. What will WEST become?",
+      "options": [
+        "NORTH-EAST",
+        "NORTH-WEST",
+        "SOUTH-EAST",
+        "SOUTH-WEST"
+      ],
+      "correctAnswer": 2,
+      "category": "logical",
+      "companyTags": [
+        "TCS",
+        "Accenture"
+      ],
+      "difficulty": "medium",
+      "explanation": "The directions are rotated by 135 degrees anti-clockwise. Rotating West 135 degrees anti-clockwise gives South-East."
+    },
+    {
+      "_id": "c4ad4ed851693a7ee9e14b1a",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Five girls are sitting on a bench to be photographed. Seema is to the left of Rani and to the right of Bindu. Mary is to the right of Rani. Reeta is between Rani and Mary. Who is sitting immediately right to Reeta?",
+      "options": [
+        "Bindu",
+        "Rani",
+        "Mary",
+        "Seema"
+      ],
+      "correctAnswer": 2,
+      "category": "logical",
+      "companyTags": [
+        "Wipro",
+        "Infosys"
+      ],
+      "difficulty": "medium",
+      "explanation": "Arrangement from left to right: Bindu -> Seema -> Rani -> Reeta -> Mary. The person immediately to the right of Reeta is Mary."
+    },
+    {
+      "_id": "8e7c13f5a2aa7d3c8d033a5f",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Which number replaces the question mark in the sequence: 7, 26, 63, 124, 215, ?",
+      "options": [
+        "342",
+        "343",
+        "511",
+        "512"
+      ],
+      "correctAnswer": 0,
+      "category": "logical",
+      "companyTags": [
+        "TCS",
+        "Cognizant"
+      ],
+      "difficulty": "medium",
+      "explanation": "Pattern is (n^3 - 1): 2^3 - 1 = 7, 3^3 - 1 = 26, 4^3 - 1 = 63, 5^3 - 1 = 124, 6^3 - 1 = 215, 7^3 - 1 = 343 - 1 = 342."
+    },
+    {
+      "_id": "baa69460f33dba2747fc5a55",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Assertion (A): Leaves are green in color.\nReason (R): Chlorophyll is a green pigment present in plants.",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correctAnswer": 0,
+      "category": "logical",
+      "companyTags": [
+        "Infosys",
+        "TCS"
+      ],
+      "difficulty": "easy",
+      "explanation": "Leaves appear green due to the presence of chlorophyll, which absorbs blue and red light and reflects green light."
+    },
+    {
+      "_id": "e1d413161a84127e0891f951",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "In a clock, the time is 3:40. What is the angle between the hour hand and the minute hand?",
+      "options": [
+        "120 degrees",
+        "130 degrees",
+        "140 degrees",
+        "150 degrees"
+      ],
+      "correctAnswer": 1,
+      "category": "logical",
+      "companyTags": [
+        "Accenture",
+        "Wipro"
+      ],
+      "difficulty": "hard",
+      "explanation": "Angle = |(30 * H) - (11/2 * M)| = |(30 * 3) - (11/2 * 40)| = |90 - 220| = |-130| = 130 degrees."
+    },
+    {
+      "_id": "d322932ebaafe7cd8d212404",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Six friends A, B, C, D, E and F are sitting in a circle facing the center. B is between F and C. A is between E and D. F is to the immediate left of D. Who is sitting opposite to A?",
+      "options": [
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "correctAnswer": 0,
+      "category": "logical",
+      "companyTags": [
+        "TCS",
+        "Infosys"
+      ],
+      "difficulty": "hard",
+      "explanation": "Arranging clockwise with D at top: D -> F -> B -> C -> E -> A. Opposite pairs are (D, C), (F, E), (B, A). Therefore, B sits opposite to A."
+    },
+    {
+      "_id": "d23a117f7df766ef564a0a8e",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Select the synonym of the word 'CANDID':",
+      "options": [
+        "Secretive",
+        "Frank",
+        "Deceptive",
+        "Arrogant"
+      ],
+      "correctAnswer": 1,
+      "category": "verbal",
+      "companyTags": [
+        "TCS",
+        "Infosys",
+        "Wipro"
+      ],
+      "difficulty": "easy",
+      "explanation": "'Candid' means truthful, straightforward, and frank."
+    },
+    {
+      "_id": "9cab763e58a7f8e620054c54",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Select the antonym of the word 'EPHEMERAL':",
+      "options": [
+        "Transient",
+        "Permanent",
+        "Fleeting",
+        "Fragile"
+      ],
+      "correctAnswer": 1,
+      "category": "verbal",
+      "companyTags": [
+        "Infosys",
+        "Cognizant"
+      ],
+      "difficulty": "medium",
+      "explanation": "'Ephemeral' means lasting for a very short time. Its opposite is 'Permanent'."
+    },
+    {
+      "_id": "43b83148353fa5e7afb2ba40",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Fill in the blank: The manager was so ________ with his work that he did not notice the fire alarm.",
+      "options": [
+        "engrossed",
+        "neglectful",
+        "confused",
+        "distracted"
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "Accenture",
+        "TCS"
+      ],
+      "difficulty": "easy",
+      "explanation": "'Engrossed' means having all one's attention absorbed by something."
+    },
+    {
+      "_id": "72f58147761644f386be46db",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Identify the part of the sentence containing an error: 'Neither of the two candidates (A) / were shortlisted (B) / for the final interview (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correctAnswer": 1,
+      "category": "verbal",
+      "companyTags": [
+        "TCS",
+        "Infosys",
+        "Wipro"
+      ],
+      "difficulty": "medium",
+      "explanation": "'Neither of' takes a singular verb. The correct phrase is 'was shortlisted' instead of 'were shortlisted'."
+    },
+    {
+      "_id": "118e27ace0c76b1613bb29c6",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Choose the correct idiom meaning: 'To bite the bullet'",
+      "options": [
+        "To accept a difficult situation with fortitude",
+        "To get into an argument",
+        "To eat quickly",
+        "To make a foolish decision"
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "Wipro",
+        "Cognizant"
+      ],
+      "difficulty": "easy",
+      "explanation": "'To bite the bullet' means to face a difficult or unpleasant situation with courage and endurance."
+    },
+    {
+      "_id": "56e72d1cf8b57311c63e1401",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Change into Passive Voice: 'The chef cooked a sumptuous dinner.'",
+      "options": [
+        "A sumptuous dinner was cooked by the chef.",
+        "A sumptuous dinner had been cooked by the chef.",
+        "A sumptuous dinner is cooked by the chef.",
+        "A sumptuous dinner was cooking by the chef."
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "TCS",
+        "Accenture"
+      ],
+      "difficulty": "easy",
+      "explanation": "Simple past active 'cooked' changes to 'was cooked' in passive voice."
+    },
+    {
+      "_id": "26e86a3deac9f8f709552c88",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Select the correctly spelt word:",
+      "options": [
+        "Accomodation",
+        "Accommodation",
+        "Acommodation",
+        "Accomadation"
+      ],
+      "correctAnswer": 1,
+      "category": "verbal",
+      "companyTags": [
+        "Infosys",
+        "Wipro"
+      ],
+      "difficulty": "easy",
+      "explanation": "The correct spelling is 'Accommodation' (double 'c' and double 'm')."
+    },
+    {
+      "_id": "0d51f535b7f635f7715a5f7e",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "One who possesses many talents is called a:",
+      "options": [
+        "Versatile",
+        "Dexterous",
+        "Polyglot",
+        "Virtuoso"
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "Cognizant",
+        "TCS"
+      ],
+      "difficulty": "easy",
+      "explanation": "'Versatile' describes someone able to adapt or do many different things with great competence."
+    },
+    {
+      "_id": "3605ccc8d9969c42260018a3",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Select the sentence with correct punctuation and grammar:",
+      "options": [
+        "Although he worked hard, he could not qualify the exam.",
+        "Although he worked hard but he could not qualify the exam.",
+        "Although he worked hard yet he could not qualify the exam.",
+        "Because he worked hard, he could not qualify the exam."
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "TCS",
+        "Infosys"
+      ],
+      "difficulty": "medium",
+      "explanation": "When 'Although' begins a dependent clause, do not use conjunctions like 'but' or 'yet' in the main clause."
+    },
+    {
+      "_id": "1b33e6634e431f7d140a9833",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Choose the word closest in meaning to 'UBIQUITOUS':",
+      "options": [
+        "Omnipresent",
+        "Rare",
+        "Magnificent",
+        "Ambiguous"
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "Infosys",
+        "Accenture"
+      ],
+      "difficulty": "medium",
+      "explanation": "'Ubiquitous' means present, appearing, or found everywhere (omnipresent)."
+    },
+    {
+      "_id": "cdb563b85784f3851be8f65e",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Fill in the blank with the appropriate preposition: She has been living in this city ________ 2018.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "correctAnswer": 1,
+      "category": "verbal",
+      "companyTags": [
+        "Wipro",
+        "Cognizant"
+      ],
+      "difficulty": "easy",
+      "explanation": "'Since' is used with specific point in time (2018) in present perfect continuous tense."
+    },
+    {
+      "_id": "65d8d9732256c4f564fee454",
+      "createdAt": "2026-08-15T15:59:41.567Z",
+      "text": "Rearrange the jumbled sentence into meaningful order:\nP: of artificial intelligence\nQ: in modern healthcare diagnostics\nR: the widespread adoption\nS: has revolutionized patient care",
+      "options": [
+        "R - P - Q - S",
+        "P - Q - R - S",
+        "R - S - P - Q",
+        "Q - P - R - S"
+      ],
+      "correctAnswer": 0,
+      "category": "verbal",
+      "companyTags": [
+        "TCS",
+        "Infosys",
+        "Accenture"
+      ],
+      "difficulty": "hard",
+      "explanation": "The coherent sentence is: 'The widespread adoption (R) of artificial intelligence (P) in modern healthcare diagnostics (Q) has revolutionized patient care (S)'."
+    }
+  ],
+  "testattempts": [
+    {
+      "_id": "5fabd37c83b29d0820795216",
+      "createdAt": "2026-08-15T15:59:41.629Z",
+      "user": "84f9a2e05c56494490a4c727",
+      "title": "TCS National Qualifier Mock",
+      "category": "mixed",
+      "company": "TCS",
+      "questions": [
+        "d751dc3143b6b78f91b55366",
+        "cdaaaf1ab15041dc62100602",
+        "ede679f667ff2fbf6fc37e96",
+        "f6069335ed25c6c82c5a3e52",
+        "d3cdfae4b99408b2fdbb1833",
+        "fbc674d3773f8146321a7d01",
+        "7ad4aacf0f94b74db8c3aefe",
+        "60797a58e94ba8c1b55ad2a6",
+        "c9d0b4d8d6aa62f8a672c3c5",
+        "15c18813ba76cb42573862ca"
+      ],
+      "answers": [
+        {
+          "question": "d751dc3143b6b78f91b55366",
+          "selectedOption": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 35
+        },
+        {
+          "question": "cdaaaf1ab15041dc62100602",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "ede679f667ff2fbf6fc37e96",
+          "selectedOption": 3,
+          "correctAnswer": 3,
+          "isCorrect": true,
+          "timeSpentSeconds": 45
+        },
+        {
+          "question": "f6069335ed25c6c82c5a3e52",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 50
+        },
+        {
+          "question": "d3cdfae4b99408b2fdbb1833",
+          "selectedOption": 3,
+          "correctAnswer": 2,
+          "isCorrect": false,
+          "timeSpentSeconds": 55
+        },
+        {
+          "question": "fbc674d3773f8146321a7d01",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 60
+        },
+        {
+          "question": "7ad4aacf0f94b74db8c3aefe",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 65
+        },
+        {
+          "question": "60797a58e94ba8c1b55ad2a6",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 70
+        },
+        {
+          "question": "c9d0b4d8d6aa62f8a672c3c5",
+          "selectedOption": 1,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 75
+        },
+        {
+          "question": "15c18813ba76cb42573862ca",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 80
+        }
+      ],
+      "totalQuestions": 10,
+      "attemptedCount": 10,
+      "correctCount": 7,
+      "incorrectCount": 3,
+      "unattemptedCount": 0,
+      "score": 7,
+      "maxScore": 10,
+      "accuracy": 70,
+      "timeTaken": 420,
+      "totalTimeLimit": 600,
+      "categoryBreakdown": {
+        "quant": {
+          "total": 4,
+          "correct": 3,
+          "incorrect": 1,
+          "accuracy": 75
+        },
+        "logical": {
+          "total": 3,
+          "correct": 2,
+          "incorrect": 1,
+          "accuracy": 66.7
+        },
+        "verbal": {
+          "total": 3,
+          "correct": 3,
+          "incorrect": 0,
+          "accuracy": 100
+        }
+      },
+      "completedAt": "2026-08-14T15:59:41.629Z"
+    },
+    {
+      "_id": "f2a8c0492b54fce0d39b2fac",
+      "createdAt": "2026-08-15T15:59:41.630Z",
+      "user": "84f9a2e05c56494490a4c727",
+      "title": "Infosys Reasoning & Verbal Test",
+      "category": "mixed",
+      "company": "Infosys",
+      "questions": [
+        "6952731ff0741ed1b23d1b34",
+        "5a6950bb02ddb2b522ce8cc8",
+        "db43bffb25d3a3f9d722ac90",
+        "8ab828356093bbd27807b1a3",
+        "896dd317b3291daaae0fd1c7",
+        "9dc26023e64b319ab4f07f0a",
+        "5771663da8113f89998c72cb",
+        "e3a61d25a045b796330881c6",
+        "be7ca8797356373385d12d47",
+        "c4ad4ed851693a7ee9e14b1a"
+      ],
+      "answers": [
+        {
+          "question": "6952731ff0741ed1b23d1b34",
+          "selectedOption": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "5a6950bb02ddb2b522ce8cc8",
+          "selectedOption": 0,
+          "correctAnswer": 0,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "db43bffb25d3a3f9d722ac90",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "8ab828356093bbd27807b1a3",
+          "selectedOption": 3,
+          "correctAnswer": 3,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "896dd317b3291daaae0fd1c7",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "9dc26023e64b319ab4f07f0a",
+          "selectedOption": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "5771663da8113f89998c72cb",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "e3a61d25a045b796330881c6",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "be7ca8797356373385d12d47",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        },
+        {
+          "question": "c4ad4ed851693a7ee9e14b1a",
+          "selectedOption": 2,
+          "correctAnswer": 2,
+          "isCorrect": true,
+          "timeSpentSeconds": 40
+        }
+      ],
+      "totalQuestions": 10,
+      "attemptedCount": 10,
+      "correctCount": 8,
+      "incorrectCount": 2,
+      "unattemptedCount": 0,
+      "score": 8,
+      "maxScore": 10,
+      "accuracy": 80,
+      "timeTaken": 480,
+      "totalTimeLimit": 600,
+      "categoryBreakdown": {
+        "quant": {
+          "total": 2,
+          "correct": 2,
+          "incorrect": 0,
+          "accuracy": 100
+        },
+        "logical": {
+          "total": 5,
+          "correct": 4,
+          "incorrect": 1,
+          "accuracy": 80
+        },
+        "verbal": {
+          "total": 3,
+          "correct": 2,
+          "incorrect": 1,
+          "accuracy": 66.7
+        }
+      },
+      "completedAt": "2026-08-15T13:59:41.630Z"
+    },
+    {
+      "_id": "ae3745c0afae9f9375b7c8d1",
+      "createdAt": "2026-08-15T16:05:16.249Z",
+      "user": "84f9a2e05c56494490a4c727",
+      "title": "TCS Placement Aptitude Mock",
+      "category": "mixed",
+      "company": "TCS",
+      "questions": [
+        "5a6950bb02ddb2b522ce8cc8",
+        "fbc674d3773f8146321a7d01",
+        "8ab828356093bbd27807b1a3",
+        "9dc26023e64b319ab4f07f0a",
+        "c9d0b4d8d6aa62f8a672c3c5"
+      ],
+      "answers": [
+        {
+          "question": "5a6950bb02ddb2b522ce8cc8",
+          "selectedOption": 1,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "fbc674d3773f8146321a7d01",
+          "selectedOption": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "8ab828356093bbd27807b1a3",
+          "selectedOption": 1,
+          "correctAnswer": 3,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "9dc26023e64b319ab4f07f0a",
+          "selectedOption": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "c9d0b4d8d6aa62f8a672c3c5",
+          "selectedOption": 1,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        }
+      ],
+      "totalQuestions": 5,
+      "attemptedCount": 5,
+      "correctCount": 0,
+      "incorrectCount": 5,
+      "unattemptedCount": 0,
+      "score": 0,
+      "maxScore": 5,
+      "accuracy": 0,
+      "timeTaken": 150,
+      "totalTimeLimit": 300,
+      "categoryBreakdown": {
+        "quant": {
+          "total": 3,
+          "correct": 0,
+          "incorrect": 3,
+          "accuracy": 0
+        },
+        "logical": {
+          "total": 2,
+          "correct": 0,
+          "incorrect": 2,
+          "accuracy": 0
+        },
+        "verbal": {
+          "total": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "accuracy": 0
+        }
+      }
+    },
+    {
+      "_id": "4248cf45818fe3d9a26ce657",
+      "createdAt": "2026-08-15T16:16:28.805Z",
+      "user": "84f9a2e05c56494490a4c727",
+      "title": "TCS Placement Aptitude Mock",
+      "category": "mixed",
+      "company": "TCS",
+      "questions": [
+        "0d51f535b7f635f7715a5f7e",
+        "db43bffb25d3a3f9d722ac90",
+        "72f58147761644f386be46db",
+        "d322932ebaafe7cd8d212404",
+        "8ab828356093bbd27807b1a3",
+        "3605ccc8d9969c42260018a3",
+        "d751dc3143b6b78f91b55366",
+        "ede679f667ff2fbf6fc37e96",
+        "f6069335ed25c6c82c5a3e52",
+        "baa69460f33dba2747fc5a55"
+      ],
+      "answers": [
+        {
+          "question": "0d51f535b7f635f7715a5f7e",
+          "selectedOption": null,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 2
+        },
+        {
+          "question": "db43bffb25d3a3f9d722ac90",
+          "selectedOption": null,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 1
+        },
+        {
+          "question": "72f58147761644f386be46db",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 0
+        },
+        {
+          "question": "d322932ebaafe7cd8d212404",
+          "selectedOption": null,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 1
+        },
+        {
+          "question": "8ab828356093bbd27807b1a3",
+          "selectedOption": null,
+          "correctAnswer": 3,
+          "isCorrect": false,
+          "timeSpentSeconds": 0
+        },
+        {
+          "question": "3605ccc8d9969c42260018a3",
+          "selectedOption": null,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 0
+        },
+        {
+          "question": "d751dc3143b6b78f91b55366",
+          "selectedOption": null,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 0
+        },
+        {
+          "question": "ede679f667ff2fbf6fc37e96",
+          "selectedOption": null,
+          "correctAnswer": 3,
+          "isCorrect": false,
+          "timeSpentSeconds": 0
+        },
+        {
+          "question": "f6069335ed25c6c82c5a3e52",
+          "selectedOption": null,
+          "correctAnswer": 2,
+          "isCorrect": false,
+          "timeSpentSeconds": 0
+        },
+        {
+          "question": "baa69460f33dba2747fc5a55",
+          "selectedOption": null,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 0
+        }
+      ],
+      "totalQuestions": 10,
+      "attemptedCount": 1,
+      "correctCount": 1,
+      "incorrectCount": 0,
+      "unattemptedCount": 9,
+      "score": 1,
+      "maxScore": 10,
+      "accuracy": 10,
+      "timeTaken": 8,
+      "totalTimeLimit": 600,
+      "categoryBreakdown": {
+        "quant": {
+          "total": 3,
+          "correct": 0,
+          "incorrect": 0,
+          "accuracy": 0
+        },
+        "logical": {
+          "total": 4,
+          "correct": 0,
+          "incorrect": 0,
+          "accuracy": 0
+        },
+        "verbal": {
+          "total": 3,
+          "correct": 1,
+          "incorrect": 0,
+          "accuracy": 33.3
+        }
+      }
+    },
+    {
+      "_id": "6257ecb8c22f2861964a1d70",
+      "createdAt": "2026-08-15T16:20:29.521Z",
+      "user": "84f9a2e05c56494490a4c727",
+      "title": "TCS Placement Aptitude Mock",
+      "category": "mixed",
+      "company": "TCS",
+      "questions": [
+        "3605ccc8d9969c42260018a3",
+        "5a6950bb02ddb2b522ce8cc8",
+        "d751dc3143b6b78f91b55366",
+        "db43bffb25d3a3f9d722ac90",
+        "9dc26023e64b319ab4f07f0a"
+      ],
+      "answers": [
+        {
+          "question": "3605ccc8d9969c42260018a3",
+          "selectedOption": 1,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "5a6950bb02ddb2b522ce8cc8",
+          "selectedOption": 2,
+          "correctAnswer": 0,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "d751dc3143b6b78f91b55366",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "db43bffb25d3a3f9d722ac90",
+          "selectedOption": 2,
+          "correctAnswer": 1,
+          "isCorrect": false,
+          "timeSpentSeconds": 30
+        },
+        {
+          "question": "9dc26023e64b319ab4f07f0a",
+          "selectedOption": 1,
+          "correctAnswer": 1,
+          "isCorrect": true,
+          "timeSpentSeconds": 30
+        }
+      ],
+      "totalQuestions": 5,
+      "attemptedCount": 5,
+      "correctCount": 2,
+      "incorrectCount": 3,
+      "unattemptedCount": 0,
+      "score": 2,
+      "maxScore": 5,
+      "accuracy": 40,
+      "timeTaken": 150,
+      "totalTimeLimit": 300,
+      "categoryBreakdown": {
+        "quant": {
+          "total": 2,
+          "correct": 1,
+          "incorrect": 1,
+          "accuracy": 50
+        },
+        "logical": {
+          "total": 2,
+          "correct": 1,
+          "incorrect": 1,
+          "accuracy": 50
+        },
+        "verbal": {
+          "total": 1,
+          "correct": 0,
+          "incorrect": 1,
+          "accuracy": 0
+        }
+      }
+    }
+  ]
+}
